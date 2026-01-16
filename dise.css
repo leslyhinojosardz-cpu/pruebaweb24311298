@@ -1,0 +1,37 @@
+
+
+h1{
+    color: rgb(255, 0, 195);
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+    font-family: monospace;
+}
+.centro{
+     background-color: rgb(253, 252, 252);
+     width: 500px;
+     height: 500px;
+     border-radius: 12px;
+    align-content: center;
+    justify-self: center;
+    border: 5px solid palevioletred;
+    border-top: 80px solid palevioletred;
+}
+.mein{
+    margin-top: 15px;
+    background: url(https://tse2.mm.bing.net/th/id/OIP.kcKl59fuPsH7ivwIZTk8nwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+.video{
+     align-content: center;
+     justify-content: center;
+     
+}
+
+body{
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    justify-content: center;
+}
